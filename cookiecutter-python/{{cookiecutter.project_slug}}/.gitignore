@@ -15,6 +15,7 @@ env/
 .idea/
 # Ignorar archivos de datos y resultados
 data/
+!data/.gitkeep
 results/
 # Ignorar archivos de logslogs/
 # Ignorar archivos de modelos entrenados
