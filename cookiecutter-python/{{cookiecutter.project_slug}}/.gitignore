@@ -16,6 +16,7 @@ env/
 # Ignorar archivos de datos y resultados
 data/
 !data/.gitkeep
+!data/raw/.gitkeep
 results/
 # Ignorar archivos de logslogs/
 # Ignorar archivos de modelos entrenados
