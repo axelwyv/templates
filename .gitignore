@@ -1,0 +1,43 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# Editor folders (VSCode, JetBrains, etc.)
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Python egg/dist info
+*.egg-info/
+dist/
+build/
+
+# Carpetas de prueba al renderizar plantillas localmente
+# (ajusta el nombre a la carpeta fija que uses para tus pruebas)
+/_test_output/
+/_render_test/
+
+# Cache de contexto de cookiecutter (si usas --replay)
+.cookiecutter_replay/
+*.replay.json
+
+# Environment variables
+.env
+
+# Jupyter Notebook checkpoints en caso de pruebas internas
+.ipynb_checkpoints
+
+# Otros archivos de caché o configuración que no quieras versionar
+.cache/
+*.log
