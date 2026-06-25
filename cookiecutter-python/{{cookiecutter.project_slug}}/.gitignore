@@ -1,0 +1,21 @@
+# genera los archivos y carpetas que no deberian ir al repositorio de github en mi proyecto1
+
+# Ignorar archivos de Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+# Ignorar archivos de Jupyter Notebook
+.ipynb_checkpoints/
+# Ignorar archivos de entorno virtual
+venv/
+env/
+# Ignorar archivos de configuración de IDEs
+.vscode/
+.idea/
+# Ignorar archivos de datos y resultados
+data/
+results/
+# Ignorar archivos de logslogs/
+# Ignorar archivos de modelos entrenados
+models/

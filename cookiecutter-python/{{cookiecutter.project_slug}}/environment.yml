@@ -1,0 +1,15 @@
+name: {{ cookiecutter.project_slug }}
+
+channels:
+  - conda-forge
+
+dependencies:
+  - python={{ cookiecutter.python_version }}
+  - numpy
+  - matplotlib
+  - pandas
+
+# Pycharm
+  - jupyterlab
+  - ipykernel
+  - debugpy
